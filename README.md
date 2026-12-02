@@ -29,6 +29,6 @@ I am an iOS Engineer specializing in scalable mobile architectures, native layou
 
 ### 📫 Connect With Me
 
-* **Portfolio:** [bilol.fun](https://bilol.fun)
+* **Portfolio:** [bilol.pro](https://bilol.pro)
 * **Email:** rayimovbilolbek@gmail.com
 * **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/bilolbek-rayimov-a1b637202)
